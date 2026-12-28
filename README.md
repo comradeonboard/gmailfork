@@ -20,7 +20,9 @@ and requires a Google Cloud OAuth client ID before it can be used.
   (for example `UI PREVIEW – NOT GMAIL`) but not removed.
 - **Gmail-themed front bar** (decorative, non-interactive, `aria-hidden`):
   - Hamburger menu icon
-  - Multicolor (red → yellow → green → blue) Gmail-style envelope "M" SVG
+  - Official current Gmail "M" envelope logo (2020 five-path SVG: `#4285f4`,
+    `#34a853`, `#fbbc04`, `#ea4335`, `#c5221f`), replacing the earlier
+    gradient approximation
   - "Gmail" wordmark in Gmail gray (`#5f6368`)
   - Rounded blue-tinted "Search in demo" pill
   - Blue circular "D" avatar
