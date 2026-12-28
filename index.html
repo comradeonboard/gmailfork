@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Account access demo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <div class="banner">DEMO ONLY &ndash; NOT GMAIL</div>
+
+    <section class="card">
+      <div class="tab" aria-hidden="true">account_access_demo.html</div>
+
+      <h1>Account access demo</h1>
+      <p class="intro">
+        This is a harmless mock-up. It does not connect to Gmail or provide
+        access to any account. Nothing you type is saved or sent anywhere.
+      </p>
+
+      <form id="demoForm" novalidate>
+        <label class="label" for="email">Email address (demo input)</label>
+        <input
+          id="email"
+          name="email"
+          type="email"
+          autocomplete="off"
+          spellcheck="false"
+          placeholder="name@example.com"
+          aria-describedby="hint"
+        />
+        <p id="hint" class="hint">Local UI demo only &mdash; no real authorization happens.</p>
+        <button id="accessBtn" class="access-btn" type="submit">Have Full Access</button>
+      </form>
+
+      <div id="result" class="result" hidden>
+        <p id="resultEmail" class="result-email"></p>
+        <span class="badge">HAVE FULL ACCESS &middot; SIMULATED</span>
+        <p class="result-note">
+          Demo badge only. No Google account was contacted and no access was granted.
+        </p>
+        <button id="resetBtn" class="reset-btn" type="button">Reset demo</button>
+      </div>
+
+      <p id="error" class="error" role="alert" hidden></p>
+    </section>
+
+    <footer class="footer">For fun and demonstration purposes only</footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
