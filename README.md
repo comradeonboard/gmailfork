@@ -9,3 +9,24 @@ and a "Have Full Access" button that shows a **simulated** badge.
 
 Hosted with GitHub Pages. The real Google OAuth version lives in `../google-auth-page`
 and requires a Google Cloud OAuth client ID before it can be used.
+
+## Design / theme notes (running log)
+
+- **Top-of-page banner:** `DEMO ONLY – NOT GMAIL` stays above every themed element so
+  the mock-up is unmistakable.
+- **Gmail-themed front bar** (decorative, non-interactive, `aria-hidden`):
+  - Hamburger menu icon
+  - Multicolor (red → yellow → green → blue) Gmail-style envelope "M" SVG
+  - "Gmail" wordmark in Gmail gray (`#5f6368`)
+  - Rounded blue-tinted "Search in demo" pill
+  - Blue circular "D" avatar
+  - Folder tab row: Inbox (active, blue underline), Starred, Sent
+- **Gmail color palette:** blue `#1a73e8` primary button/active tab,
+  `#f6f8fc` light bar background, `#eaf1fb` search pill, `#dadce0` borders,
+  `#5f6368` secondary text, Google four-color accent gradient.
+- **Demo card:** `account_access_demo.html` file tab, "Account access demo" heading,
+  disclaimer ("does not connect to Gmail or provide access to any account"),
+  email input, "Have Full Access" button, and a `HAVE FULL ACCESS · SIMULATED`
+  badge with an explicit "no access was granted" note.
+- **No real auth:** input is checked for email format only; no network calls,
+  cookies, localStorage, or password fields.

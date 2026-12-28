@@ -41,6 +41,91 @@ body {
   margin-bottom: 16px;
 }
 
+/* Gmail-themed front bar (decorative only; not connected to Gmail) */
+.gmail-bar {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  margin-bottom: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(15, 23, 42, 0.06);
+}
+
+.gmail-bar-top {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  background: #f6f8fc;
+}
+
+.menu-icon {
+  display: inline-flex;
+  color: #5f6368;
+  flex: none;
+}
+
+.gmail-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex: none;
+}
+
+.gmail-wordmark {
+  font-size: 21px;
+  font-weight: 500;
+  letter-spacing: -0.4px;
+  color: #5f6368;
+}
+
+.gmail-search {
+  flex: 1;
+  min-width: 0;
+  background: #eaf1fb;
+  color: #5f6368;
+  border-radius: 999px;
+  padding: 8px 14px;
+  font-size: 13px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: left;
+}
+
+.avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  flex: none;
+  background: #1a73e8;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.gmail-tabs {
+  display: flex;
+  gap: 6px;
+  padding: 0 14px;
+  border-top: 1px solid #eceff1;
+}
+
+.gmail-tab {
+  font-size: 13px;
+  font-weight: 500;
+  color: #5f6368;
+  padding: 10px 12px;
+  border-bottom: 2px solid transparent;
+}
+
+.gmail-tab.active {
+  color: var(--blue);
+  border-bottom-color: var(--blue);
+}
+
 .card {
   background: var(--card);
   border: 1px solid var(--line);
