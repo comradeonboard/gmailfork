@@ -1,5 +1,7 @@
 # Account access demo
 
+## CSC-GRB ASSIGNMENT
+
 A static, harmless UI mock-up of an account-access screen. It has an email input
 and a "Have Full Access" button that shows a **simulated** badge.
 
@@ -10,10 +12,12 @@ and a "Have Full Access" button that shows a **simulated** badge.
 Hosted with GitHub Pages. The real Google OAuth version lives in `../google-auth-page`
 and requires a Google Cloud OAuth client ID before it can be used.
 
-## Design / theme notes (running log)
+### Design / theme notes (running log)
 
 - **Top-of-page banner:** `DEMO ONLY – NOT GMAIL` stays above every themed element so
-  the mock-up is unmistakable.
+  the mock-up is unmistakable. This labeling is intentional and must stay on any
+  Gmail-themed page that is not connected to real Google OAuth; it can be reworded
+  (for example `UI PREVIEW – NOT GMAIL`) but not removed.
 - **Gmail-themed front bar** (decorative, non-interactive, `aria-hidden`):
   - Hamburger menu icon
   - Multicolor (red → yellow → green → blue) Gmail-style envelope "M" SVG
