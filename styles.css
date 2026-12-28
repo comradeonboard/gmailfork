@@ -115,16 +115,6 @@ body {
   text-align: center;
 }
 
-.tab {
-  display: inline-block;
-  font-size: 12px;
-  color: var(--muted);
-  background: #f1f3f4;
-  border-radius: 6px;
-  padding: 4px 10px;
-  margin-bottom: 18px;
-}
-
 h1 {
   margin: 0 0 12px;
   font-size: 26px;
