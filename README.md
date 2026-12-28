@@ -24,8 +24,9 @@ and requires a Google Cloud OAuth client ID before it can be used.
   - "Gmail" wordmark in Gmail gray (`#5f6368`)
   - Rounded blue-tinted "Search in demo" pill
   - Blue circular "D" avatar
-  - Folder tab row: Inbox (active, blue underline), Starred, Sent
-- **Gmail color palette:** blue `#1a73e8` primary button/active tab,
+  - Folder tab row (Inbox / Starred / Sent) was added in the first theme pass and
+    then removed at request; the top bar is now menu + logo + search pill + avatar
+- **Gmail color palette:** blue `#1a73e8` primary button,
   `#f6f8fc` light bar background, `#eaf1fb` search pill, `#dadce0` borders,
   `#5f6368` secondary text, Google four-color accent gradient.
 - **Demo card:** `account_access_demo.html` file tab, "Account access demo" heading,

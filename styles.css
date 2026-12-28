@@ -106,26 +106,6 @@ body {
   font-weight: 600;
 }
 
-.gmail-tabs {
-  display: flex;
-  gap: 6px;
-  padding: 0 14px;
-  border-top: 1px solid #eceff1;
-}
-
-.gmail-tab {
-  font-size: 13px;
-  font-weight: 500;
-  color: #5f6368;
-  padding: 10px 12px;
-  border-bottom: 2px solid transparent;
-}
-
-.gmail-tab.active {
-  color: var(--blue);
-  border-bottom-color: var(--blue);
-}
-
 .card {
   background: var(--card);
   border: 1px solid var(--line);
