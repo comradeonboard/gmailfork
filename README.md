@@ -1,4 +1,4 @@
-# Account access demo
+# gmailfork
 
 ## CSC-GRB ASSIGNMENT
 
@@ -29,7 +29,7 @@ and requires a Google Cloud OAuth client ID before it can be used.
 - **Gmail color palette:** blue `#1a73e8` primary button,
   `#f6f8fc` light bar background, `#eaf1fb` search pill, `#dadce0` borders,
   `#5f6368` secondary text, Google four-color accent gradient.
-- **Demo card:** "Account access demo" heading (the `account_access_demo.html` file
+- **Demo card:** "gmailfork" heading (the `account_access_demo.html` file
   tab from the first pass was removed at request),
   disclaimer ("does not connect to Gmail or provide access to any account"),
   email input, "Have Full Access" button, and a `HAVE FULL ACCESS · SIMULATED`
