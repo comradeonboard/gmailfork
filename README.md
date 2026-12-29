@@ -6,6 +6,9 @@ Gmail-themed UI mock-up with an email input and a "Have Full Access" button that
 shows a **simulated** badge.
 
 - Live site: https://comradeonboard.github.io/gmailfork/
+- **Real Google Auth version:** moved to https://github.com/comradeonboard/gmailfork-auth
+  (live at https://comradeonboard.github.io/gmailfork-auth/). It contains the
+  Google Identity Services sign-in, configured OAuth client ID, and the Gmail API call.
 - Clearly labeled `DEMO ONLY – NOT GMAIL` and `HAVE FULL ACCESS · SIMULATED`.
 - No real authorization, no network requests, no cookies, no localStorage,
   no password fields — input is format-checked locally only.
