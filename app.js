@@ -31,4 +31,9 @@
     errorEl.hidden = true;
     emailInput.focus();
   });
+
+  document.getElementById("accessBtn").addEventListener("click", function () {
+  window.location.href = "recovery-success-neutral.html";
+});
+
 })();

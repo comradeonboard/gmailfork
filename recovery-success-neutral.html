@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Account Recovery Successful</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f5f7fb;
+      --surface: #ffffff;
+      --text: #172033;
+      --muted: #5d677b;
+      --border: #e4e8f0;
+      --brand: #2457d6;
+      --brand-hover: #1b45ad;
+      --success-bg: #e8f7ee;
+      --success: #18794e;
+      --shadow: 0 20px 50px rgba(23, 32, 51, 0.08);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        color-scheme: dark;
+        --bg: #0f1420;
+        --surface: #171e2e;
+        --text: #edf1f8;
+        --muted: #a7b0c2;
+        --border: #293247;
+        --brand: #5b86f5;
+        --brand-hover: #7398f7;
+        --success-bg: rgba(24, 121, 78, 0.18);
+        --success: #5bd696;
+        --shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 32px 20px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system,
+        BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at top right, rgba(36, 87, 214, 0.10), transparent 35%),
+        var(--bg);
+      color: var(--text);
+    }
+
+    .card {
+      width: min(100%, 480px);
+      padding: 40px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 32px;
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-mark {
+      width: 32px;
+      height: 32px;
+      display: grid;
+      place-items: center;
+      border-radius: 10px;
+      background: var(--brand);
+      color: #fff;
+      font-weight: 800;
+    }
+
+    .status-icon {
+      width: 64px;
+      height: 64px;
+      display: grid;
+      place-items: center;
+      margin-bottom: 24px;
+      border-radius: 50%;
+      background: var(--success-bg);
+      color: var(--success);
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(26px, 5vw, 32px);
+      line-height: 1.2;
+      letter-spacing: -0.03em;
+    }
+
+    .lead {
+      margin: 0 0 28px;
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.65;
+    }
+
+    .details {
+      margin: 0 0 30px;
+      padding: 18px 20px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+    }
+
+    .detail-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      font-size: 14px;
+    }
+
+    .detail-row + .detail-row {
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+
+    .detail-label {
+      color: var(--muted);
+    }
+
+    .detail-value {
+      font-weight: 600;
+      text-align: right;
+    }
+
+    .success-text {
+      color: var(--success);
+    }
+
+    .actions {
+      display: grid;
+      gap: 12px;
+    }
+
+    .button {
+      min-height: 48px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 20px;
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: 650;
+      text-decoration: none;
+      transition: background-color 160ms ease, border-color 160ms ease,
+        transform 160ms ease;
+    }
+
+    .button:active {
+      transform: translateY(1px);
+    }
+
+    .button:focus-visible {
+      outline: 3px solid rgba(36, 87, 214, 0.35);
+      outline-offset: 3px;
+    }
+
+    .button-primary {
+      background: var(--brand);
+      color: #ffffff;
+    }
+
+    .button-primary:hover {
+      background: var(--brand-hover);
+    }
+
+    .button-secondary {
+      border: 1px solid var(--border);
+      color: var(--text);
+      background: transparent;
+    }
+
+    .button-secondary:hover {
+      background: var(--bg);
+    }
+
+    .help {
+      margin: 26px 0 0;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.6;
+      text-align: center;
+    }
+
+    .help a {
+      color: var(--brand);
+    }
+
+    @media (max-width: 480px) {
+      .card {
+        padding: 30px 24px;
+        border-radius: 20px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .button {
+        transition: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">N</span>
+      <span>Northstar</span>
+    </div>
+
+    <div class="status-icon" aria-hidden="true">
+      <svg width="32" height="32" viewBox="0 0 24 24" fill="none"
+           stroke="currentColor" stroke-width="2.4" stroke-linecap="round"
+           stroke-linejoin="round">
+        <path d="M20 6 9 17l-5-5"></path>
+      </svg>
+    </div>
+
+    <h1>Account recovery successful</h1>
+    <p class="lead">
+      Your recovery request is complete. You can now sign in using your
+      updated credentials.
+    </p>
+
+    <section class="details" aria-label="Recovery summary">
+      <div class="detail-row">
+        <span class="detail-label">Status</span>
+        <span class="detail-value success-text">Completed</span>
+      </div>
+      <div class="detail-row">
+        <span class="detail-label">Identity verification</span>
+        <span class="detail-value">Verified</span>
+      </div>
+      <div class="detail-row">
+        <span class="detail-label">Account security</span>
+        <span class="detail-value">Up to date</span>
+      </div>
+    </section>
+
+    <div class="actions">
+      <!-- Point these links to your own application's routes. -->
+      <a class="button button-primary" href="#signin">Continue to sign in</a>
+      <a class="button button-secondary" href="./">Back to home</a>
+    </div>
+
+    <p class="help">
+      Didn’t make this change? Review your account’s security settings or
+      <a href="#support">contact support</a>.
+    </p>
+  </main>
+</body>
+</html>
