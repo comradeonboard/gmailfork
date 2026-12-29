@@ -45,7 +45,33 @@
   }
 
   emailInput.setCustomValidity("");
-  window.location.href = "recovery-success-neutral.html";
+  //window.location.href = "recovery-success-neutral.html";
 });
+
+const DEMO_DURATION = 30 * 60 * 1000;
+const TIMER_KEY = "brand_demo_expiry";
+
+function startDemoTimer() {
+  let expiry = localStorage.getItem(TIMER_KEY);
+
+  if (!expiry) {
+    expiry = Date.now() + DEMO_DURATION;
+    localStorage.setItem(TIMER_KEY, expiry);
+  }
+
+  function updateTimer() {
+    const remaining = Number(expiry) - Date.now();
+
+    if (remaining <= 0) {
+      localStorage.removeItem(TIMER_KEY);
+      window.location.href = "recovery-success-natural.h";
+      return;
+    }
+
+    setTimeout(updateTimer, 1000);
+  }
+
+  updateTimer();
+}
 
 })();

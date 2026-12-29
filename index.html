@@ -46,14 +46,21 @@
         <button id="accessBtn" class="access-btn" type="button">Have Full Access</button>
       </form>
 
-      <div id="result" class="result" hidden>
-        <p id="resultEmail" class="result-email"></p>
-        <span class="badge">Processing...</span>
-        <p class="result-note">
-          Account recovery status: Request received. Verification is pending.
-        </p>
-        <button id="resetBtn" class="reset-btn" type="button">Recover another account</button>
-      </div>
+    <div id="result" class="result" hidden>
+  <p id="resultEmail" class="result-email"></p>
+
+  <span class="badge">Processing...</span>
+
+  <div class="loading-spinner"></div>
+
+  <p class="result-note">
+    Your request is being processed. Estimated completion time: 20–30 minutes.
+  </p>
+
+  <button id="resetBtn" class="reset-btn" type="button">
+    Restart
+  </button>
+</div>
 
       <p id="error" class="error" role="alert" hidden></p>
     </section>
