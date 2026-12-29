@@ -2,43 +2,26 @@
 
 ## CSC-GRB ASSIGNMENT
 
-Real Google OAuth sign-in page with a live Gmail API call. Uses Google Identity
-Services (GIS) and Google's official consent screen — no password collection, no
-fake "access granted" claims, access token kept in memory only.
+Gmail-themed UI mock-up with an email input and a "Have Full Access" button that
+shows a **simulated** badge.
 
 - Live site: https://comradeonboard.github.io/gmailfork/
-- Cloud project: `my-vs-code-509720` (`gmailfork` Web application OAuth client)
+- Clearly labeled `DEMO ONLY – NOT GMAIL` and `HAVE FULL ACCESS · SIMULATED`.
+- No Google Auth, no OAuth, no Gmail API, no network requests, no cookies,
+  no localStorage, no password fields — input is format-checked locally only.
 
 ### Process log
 
-1. Built a Gmail-themed UI mock-up first with the current official Gmail "M" logo,
-   email input, "Have Full Access" button, and simulated badge, keeping
-   `DEMO ONLY – NOT GMAIL` and "SIMULATED" labels visible. Folder tab row and
-   `account_access_demo.html` file tab were removed at request. This mock-up is
-   kept locally only (`~/gmailfork-demo-local/`) and is not deployed.
-2. Built the real version with the same simple card layout, replacing the
-   simulated action with Google Identity Services and Google's official consent
-   screen; removed Gmail branding from the real page.
-3. Installed Google Cloud SDK (`gcloud` 596.0.2) in `~/google-cloud-sdk`, signed
-   in as `comradeonboard@gmail.com`, set default project `my-vs-code-509720`,
-   and enabled `gmail.googleapis.com` (Gmail API).
-4. Added `gmail.readonly` and a live Gmail API call (`users/me/labels/UNREAD`)
-   that appears only after Google grants that scope.
-5. Created the Web application OAuth client `gmailfork` with Authorized
-   JavaScript origins `https://comradeonboard.github.io` and
-   `http://localhost:8000`; stored its public **Client ID** in `config.js`.
-   The Client secret is intentionally not in this repo (not needed for the
-   browser-only flow).
-6. Consolidated everything into this single `gmailfork` repo (the temporary
-   `gmailfork-auth` repo was created by mistake and should be deleted in GitHub
-   Settings), and removed the demo from the deployed site at request.
+1. Built the Gmail-themed UI mock-up with the current official Gmail "M" logo,
+   email input, "Have Full Access" button, and simulated badge. Folder tab row
+   and `account_access_demo.html` file tab were removed at request.
+2. Explored a real Google OAuth + Gmail API version separately (Cloud project
+   `my-vs-code-509720`, `gmail.readonly`, `gcloud` CLI, OAuth client `gmailfork`),
+   then removed all Google Auth / API code from this repo at request. A local
+   backup of that version is kept in `~/gmailfork-oauth-local/` (not deployed).
+3. Kept the labeled mock-up as the only deployed version in this single repo.
 
 ### Notes
 
-- Gmail is a sensitive scope: while the app is in Testing, only accounts listed
-  under **Google Auth Platform → Audience → Test users** can sign in.
-- For production with other accounts, Google OAuth app verification is required,
-  and a backend authorization-code + PKCE flow is recommended.
-- Local testing: `python3 -m http.server 8000` (GIS does not work from `file://`).
 - Working rules for future edits are in `PROJECT_NOTES.md` (single repo, update
   README on every change, keep honest labeling on any non-OAuth Gmail-themed UI).
