@@ -41,3 +41,5 @@ fake "access granted" claims, access token kept in memory only.
 - For production with other accounts, Google OAuth app verification is required,
   and a backend authorization-code + PKCE flow is recommended.
 - Local testing: `python3 -m http.server 8000` (GIS does not work from `file://`).
+- Working rules for future edits are in `PROJECT_NOTES.md` (single repo, update
+  README on every change, keep honest labeling on any non-OAuth Gmail-themed UI).

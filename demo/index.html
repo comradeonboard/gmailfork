@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>gmailaccountrecovery</title>
+  <title>gmailfork</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <main class="shell">
-    <div class="banner">GMAIL ACCOUNT RECOVERY</div>
+    <div class="banner">DEMO ONLY &ndash; NOT GMAIL</div>
 
     <header class="gmail-bar" aria-label="Gmail-themed demo header">
       <div class="gmail-bar-top">
@@ -25,19 +25,20 @@
           </svg>
           <span class="gmail-wordmark">Gmail</span>
         </div>
-        <div class="gmail-search" aria-hidden="true"></div>
+        <div class="gmail-search" aria-hidden="true">Search in demo</div>
         <span class="avatar" aria-hidden="true">D</span>
       </div>
     </header>
 
     <section class="card">
-      <h1>Recover your Google Account</h1>
+      <h1>gmailfork</h1>
       <p class="intro">
-        Follow Google's account recovery process to regain access to your account
+        This is a harmless mock-up. It does not connect to Gmail or provide
+        access to any account. Nothing you type is saved or sent anywhere.
       </p>
 
       <form id="demoForm" novalidate>
-        <label class="label" for="email">Email address</label>
+        <label class="label" for="email">Email address (demo input)</label>
         <input
           id="email"
           name="email"
@@ -47,23 +48,23 @@
           placeholder="name@example.com"
           aria-describedby="hint"
         />
-        <p id="hint" class="hint">Account Recovery Center</p>
+        <p id="hint" class="hint">Local UI demo only &mdash; no real authorization happens.</p>
         <button id="accessBtn" class="access-btn" type="submit">Have Full Access</button>
       </form>
 
       <div id="result" class="result" hidden>
         <p id="resultEmail" class="result-email"></p>
-        <span class="badge">Processing</span>
+        <span class="badge">HAVE FULL ACCESS &middot; SIMULATED</span>
         <p class="result-note">
-          Your recovery request is being reviewed. Further instructions will be sent to the contact information provided once verification is complete.
+          Demo badge only. No Google account was contacted and no access was granted.
         </p>
-        <button id="resetBtn" class="reset-btn" type="button">Reset</button>
+        <button id="resetBtn" class="reset-btn" type="button">Reset demo</button>
       </div>
 
       <p id="error" class="error" role="alert" hidden></p>
     </section>
 
-    <footer class="footer">Your account security and privacy are our priority.</footer>
+    <footer class="footer">For fun and demonstration purposes only</footer>
   </main>
 
   <script src="app.js"></script>
