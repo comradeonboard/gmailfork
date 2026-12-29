@@ -2,39 +2,42 @@
 
 ## CSC-GRB ASSIGNMENT
 
-A static, harmless UI mock-up of an account-access screen. It has an email input
-and a "Have Full Access" button that shows a **simulated** badge.
+Real Google OAuth sign-in page with a live Gmail API call. Uses Google Identity
+Services (GIS) and Google's official consent screen — no password collection, no
+fake "access granted" claims, access token kept in memory only.
 
-- No connection to Gmail or Google.
-- No passwords, no network requests, no cookies, no storage.
-- Clearly labeled "DEMO ONLY – NOT GMAIL" and "SIMULATED".
+- Live site: https://comradeonboard.github.io/gmailfork/
+- Early Gmail-themed UI mock-up: https://comradeonboard.github.io/gmailfork/demo/
+- Cloud project: `my-vs-code-509720` (`gmailfork` Web application OAuth client)
 
-Hosted with GitHub Pages. The real Google OAuth version lives in `../google-auth-page`
-and requires a Google Cloud OAuth client ID before it can be used.
+### Process log
 
-### Design / theme notes (running log)
+1. Built the Gmail-themed UI mock-up first (`demo/`) with the current official
+   Gmail "M" logo, email input, "Have Full Access" button, and simulated badge,
+   keeping `DEMO ONLY – NOT GMAIL` and "SIMULATED" labels visible. Folder tab row
+   and `account_access_demo.html` file tab were later removed at request.
+2. Built the real version with the same simple card layout, replacing the
+   simulated action with Google Identity Services and Google's official consent
+   screen; removed Gmail branding from the real page.
+3. Installed Google Cloud SDK (`gcloud` 596.0.2) in `~/google-cloud-sdk`, signed
+   in as `comradeonboard@gmail.com`, set default project `my-vs-code-509720`,
+   and enabled `gmail.googleapis.com` (Gmail API).
+4. Added `gmail.readonly` and a live Gmail API call (`users/me/labels/UNREAD`)
+   that appears only after Google grants that scope.
+5. Created the Web application OAuth client `gmailfork` with Authorized
+   JavaScript origins `https://comradeonboard.github.io` and
+   `http://localhost:8000`; stored its public **Client ID** in `config.js`.
+   The Client secret is intentionally not in this repo (not needed for the
+   browser-only flow).
+6. Consolidated everything into this single `gmailfork` repo (the temporary
+   `gmailfork-auth` repo was removed).
 
-- **Top-of-page banner:** `DEMO ONLY – NOT GMAIL` stays above every themed element so
-  the mock-up is unmistakable. This labeling is intentional and must stay on any
-  Gmail-themed page that is not connected to real Google OAuth; it can be reworded
-  (for example `UI PREVIEW – NOT GMAIL`) but not removed.
-- **Gmail-themed front bar** (decorative, non-interactive, `aria-hidden`):
-  - Hamburger menu icon
-  - Official current Gmail "M" envelope logo (2020 five-path SVG: `#4285f4`,
-    `#34a853`, `#fbbc04`, `#ea4335`, `#c5221f`), replacing the earlier
-    gradient approximation
-  - "Gmail" wordmark in Gmail gray (`#5f6368`)
-  - Rounded blue-tinted "Search in demo" pill
-  - Blue circular "D" avatar
-  - Folder tab row (Inbox / Starred / Sent) was added in the first theme pass and
-    then removed at request; the top bar is now menu + logo + search pill + avatar
-- **Gmail color palette:** blue `#1a73e8` primary button,
-  `#f6f8fc` light bar background, `#eaf1fb` search pill, `#dadce0` borders,
-  `#5f6368` secondary text, Google four-color accent gradient.
-- **Demo card:** "gmailfork" heading (the `account_access_demo.html` file
-  tab from the first pass was removed at request),
-  disclaimer ("does not connect to Gmail or provide access to any account"),
-  email input, "Have Full Access" button, and a `HAVE FULL ACCESS · SIMULATED`
-  badge with an explicit "no access was granted" note.
-- **No real auth:** input is checked for email format only; no network calls,
-  cookies, localStorage, or password fields.
+### Setup / notes
+
+- Authorized origins cover all paths on `https://comradeonboard.github.io`, so
+  both root and `/demo/` work with the same client ID.
+- Gmail is a sensitive scope: while the app is in Testing, only accounts listed
+  under **Google Auth Platform → Audience → Test users** can sign in.
+- For production with other accounts, Google OAuth app verification is required,
+  and a backend authorization-code + PKCE flow is recommended.
+- Local testing: `python3 -m http.server 8000` (GIS does not work from `file://`).

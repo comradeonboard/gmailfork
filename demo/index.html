@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>gmailaccountrecovery</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="shell">
+    <div class="banner">GMAIL ACCOUNT RECOVERY</div>
+
+    <header class="gmail-bar" aria-label="Gmail-themed demo header">
+      <div class="gmail-bar-top">
+        <span class="menu-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+        </span>
+        <div class="gmail-brand" aria-hidden="true">
+          <svg class="gmail-m" viewBox="52 42 88 66" width="28" height="21" role="img" aria-label="Gmail logo">
+            <path fill="#4285f4" d="M58 108h14V74L52 59v43c0 3.32 2.69 6 6 6"/>
+            <path fill="#34a853" d="M120 108h14c3.32 0 6-2.69 6-6V59l-20 15"/>
+            <path fill="#fbbc04" d="M120 48v26l20-15v-8c0-7.42-8.47-11.65-14.4-7.2"/>
+            <path fill="#ea4335" d="M72 74V48l24 18 24-18v26L96 92"/>
+            <path fill="#c5221f" d="M52 51v8l20 15V48l-5.6-4.2c-5.94-4.45-14.4-.22-14.4 7.2"/>
+          </svg>
+          <span class="gmail-wordmark">Gmail</span>
+        </div>
+        <div class="gmail-search" aria-hidden="true"></div>
+        <span class="avatar" aria-hidden="true">D</span>
+      </div>
+    </header>
+
+    <section class="card">
+      <h1>Recover your Google Account</h1>
+      <p class="intro">
+        Follow Google's account recovery process to regain access to your account
+      </p>
+
+      <form id="demoForm" novalidate>
+        <label class="label" for="email">Email address</label>
+        <input
+          id="email"
+          name="email"
+          type="email"
+          autocomplete="off"
+          spellcheck="false"
+          placeholder="name@example.com"
+          aria-describedby="hint"
+        />
+        <p id="hint" class="hint">Account Recovery Center</p>
+        <button id="accessBtn" class="access-btn" type="submit">Have Full Access</button>
+      </form>
+
+      <div id="result" class="result" hidden>
+        <p id="resultEmail" class="result-email"></p>
+        <span class="badge">Processing</span>
+        <p class="result-note">
+          Your recovery request is being reviewed. Further instructions will be sent to the contact information provided once verification is complete.
+        </p>
+        <button id="resetBtn" class="reset-btn" type="button">Reset</button>
+      </div>
+
+      <p id="error" class="error" role="alert" hidden></p>
+    </section>
+
+    <footer class="footer">Your account security and privacy are our priority.</footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
