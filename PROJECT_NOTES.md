@@ -4,7 +4,7 @@
   this project; updates go into `gmailfork`.
 - **On every update**, commit and push both the code changes and the matching
   `README.md` update (process log / notes).
-- Root = real Google OAuth + Gmail API app. `demo/` = clearly labeled
-  "DEMO ONLY – NOT GMAIL" UI mock-up kept for process/design history.
+- Root = labeled "DEMO ONLY – NOT GMAIL" UI mock-up (the live/submission link).
+  `demo/` = real Google OAuth + Gmail API app.
 - Any Gmail-branded page that is not using Google's official OAuth consent screen
   must keep its "DEMO ONLY – NOT GMAIL" banner and "SIMULATED" badge.
