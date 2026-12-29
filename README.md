@@ -7,19 +7,16 @@ shows a **simulated** badge.
 
 - Live site: https://comradeonboard.github.io/gmailfork/
 - Clearly labeled `DEMO ONLY – NOT GMAIL` and `HAVE FULL ACCESS · SIMULATED`.
-- No Google Auth, no OAuth, no Gmail API, no network requests, no cookies,
-  no localStorage, no password fields — input is format-checked locally only.
+- No real authorization, no network requests, no cookies, no localStorage,
+  no password fields — input is format-checked locally only.
 
-### Process log
+### Design notes
 
-1. Built the Gmail-themed UI mock-up with the current official Gmail "M" logo,
-   email input, "Have Full Access" button, and simulated badge. Folder tab row
-   and `account_access_demo.html` file tab were removed at request.
-2. Explored a real Google OAuth + Gmail API version separately (Cloud project
-   `my-vs-code-509720`, `gmail.readonly`, `gcloud` CLI, OAuth client `gmailfork`),
-   then removed all Google Auth / API code from this repo at request. A local
-   backup of that version is kept in `~/gmailfork-oauth-local/` (not deployed).
-3. Kept the labeled mock-up as the only deployed version in this single repo.
+- Official current Gmail "M" envelope logo and Gmail-style top bar (menu icon,
+  "Gmail" wordmark, search pill, avatar); folder tabs and file tab were removed.
+- Gmail color palette: blue `#1a73e8` primary button, `#f6f8fc` bar background,
+  `#eaf1fb` search pill, `#dadce0` borders, `#5f6368` secondary text.
+- Honest banner and "SIMULATED" badge stay visible on any non-OAuth Gmail-themed UI.
 
 ### Notes
 
