@@ -32,7 +32,19 @@
     emailInput.focus();
   });
 
-  document.getElementById("accessBtn").addEventListener("click", function () {
+  document.getElementById("accessBtn").addEventListener("click", function (event) {
+  event.preventDefault();
+
+  const emailInput = document.getElementById("email");
+
+  if (!emailInput.value.trim()) {
+    emailInput.focus();
+    emailInput.setCustomValidity("Please enter your email address.");
+    emailInput.reportValidity();
+    return;
+  }
+
+  emailInput.setCustomValidity("");
   window.location.href = "recovery-success-neutral.html";
 });
 
