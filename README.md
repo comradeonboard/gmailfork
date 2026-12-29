@@ -16,9 +16,9 @@ shows a **simulated** badge.
   "Gmail" wordmark, search pill, avatar); folder tabs and file tab were removed.
 - Gmail color palette: blue `#1a73e8` primary button, `#f6f8fc` bar background,
   `#eaf1fb` search pill, `#dadce0` borders, `#5f6368` secondary text.
-- Honest banner and "SIMULATED" badge stay visible on any non-OAuth Gmail-themed UI.
+- Honest banner and "SIMULATED" badge stay visible on every page.
 
 ### Notes
 
 - Working rules for future edits are in `PROJECT_NOTES.md` (single repo, update
-  README on every change, keep honest labeling on any non-OAuth Gmail-themed UI).
+  README on every change, keep the disclaimer and simulated badge visible).

@@ -5,6 +5,5 @@
 - **On every update**, commit and push both the code changes and the matching
   `README.md` update (process log / notes).
 - Root = labeled "DEMO ONLY – NOT GMAIL" UI mock-up (the deployed page).
-- No OAuth / API / real-auth code in this repo or local project folders.
-- Any Gmail-branded page that is not using Google's official OAuth consent screen
-  must keep its "DEMO ONLY – NOT GMAIL" banner and "SIMULATED" badge.
+- Only the labeled mock-up code lives in this repo and local project folders.
+- Keep the "DEMO ONLY – NOT GMAIL" banner and "SIMULATED" badge visible.
