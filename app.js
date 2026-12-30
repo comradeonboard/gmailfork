@@ -46,6 +46,8 @@
 
   emailInput.setCustomValidity("");
   //window.location.href = "recovery-success-neutral.html";
+
+  form.requestSubmit();
 });
 
 const DEMO_DURATION = 30 * 60 * 1000;
